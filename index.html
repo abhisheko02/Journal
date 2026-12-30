@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Journal</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="logo">journal.</a>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="entries.html">Entries</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="mood.html">Mood History</a>
+                <a href="#about">About</a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero" id="home">
+                <p class="date" id="today"></p>
+                <h1>
+                    A place for<br>
+                    <em>your thoughts...</em>
+                </h1>
+                <section class="streak-dashboard">
+                    <div class="streak-heading">
+                        <p class="streak-label">YOUR JOURNALING JOURNEY</p>
+                        <h2>Small moments,<br><em>lasting habits.</em></h2>
+                    </div>
+                    <div class="streak-grid">
+                        <div class="streak-card current-streak">
+                            <span class="streak-icon">🔥</span>
+                            <p>Current streak</p>
+                            <h3><span id="currentStreak">0</span> days</h3>
+                            <small>Keep showing up for yourself.</small>
+                        </div>
+                        <div class="streak-card">
+                            <span class="streak-icon">🏆</span>
+                            <p>Longest streak</p>
+                            <h3><span id="longestStreak">0</span> days</h3>
+                            <small>Your personal best.</small>
+                        </div>
+                        <div class="streak-card">
+                            <span class="streak-icon">✍️</span>
+                            <p>Total entries</p>
+                            <h3 id="streakTotalEntries">0</h3>
+                            <small>Thoughts you've saved.</small>
+                        </div>
+                        <div class="streak-card">
+                            <span class="streak-icon">📅</span>
+                            <p>Days journaled</p>
+                            <h3 id="daysJournaled">0</h3>
+                            <small>Days you've made time to write.</small>
+                        </div>
+                    </div>
+                </section>
+                <p class="intro">
+                    Write down what happened, what you felt or simply what is on your mind.
+                </p>
+                <button class="write-btn" onclick="startWriting()">
+                    Write today's entry...
+                </button>
+            </section>
+            <section class="entries" id="entries">
+                <div class="section-heading">
+                    <span>01</span>
+                    <h2>Recent Entries</h2>
+                </div>
+                <div id="entryList" class="entry-list">
+                </div>
+            </section>
+            <section class="about" id="about">
+                <div class="section-heading">
+                    <span>02</span>
+                    <h2>A private corner of the internet.</h2>
+                </div>
+                <p>
+                    This journal is yours.<br>
+                    There are no followers, no likes, and no audience to judge you!
+                </p>
+                <p>
+                    Just you, your thoughts and the things you don't want to forget.
+                </p>
+            </section>
+        </main>
+        <footer>
+            <p>
+                Made for thoughts that deserve to be remembered.
+                @abhisheko03
+            </p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

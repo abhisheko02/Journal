@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: #f4f0e8;
+    color: #222;
+    font-family: "DM Mono", monospace;
+    line-height: 1.6;
+}
+.navbar{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    border-bottom: 1px solid #d6d0c4;
+}
+.logo{
+    font-family: "Libre Baskerville", serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #222;
+}
+.back-link{
+    text-decoration: none;
+    color: #777;
+    font-size: 12px;
+    transition: 0.2s;
+}
+.back-link:hover{
+    color: #222;
+}
+.date{
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 35px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.write-page{
+    max-width: 900px;
+    margin: auto;
+    padding: 100px 7% 150px;
+}
+.title-input{
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Libre Baskerville", serif;
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 400;
+    color: #222;
+    margin-bottom: 55px;
+}
+.title-input::placeholder{
+    color: #aaa;
+}
+.mood-section{
+    margin-bottom: 40px;
+}
+.label{
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #999;
+    margin-bottom: 15px;
+}
+.moods{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.mood{
+    width: 48px;
+    height: 38px;
+    background: transparent;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    cursor: pointer;
+    color: #777;
+    transition: 0.2s;
+}
+.mood:hover{
+    border-color: #222;
+    color: #222;
+}
+.mood.selected{
+    background: #222;
+    color: white;
+    border-color: #222;
+}
+.writing-area{
+    width: 100%;
+    min-height: 500px;
+    resize: vertical;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: "Libre Baskerville", serif;
+    font-size: 19px;
+    line-height: 2;
+    color: #333;
+}
+.writing-area::placeholder{
+    color: #aaa;
+}
+.writing-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #d6d0c4;
+    padding-top: 20px;
+    margin-top: 30px;
+}
+#wordCount{
+    color: #999;
+    font-size: 11px;
+}
+.save-btn{
+    background: #222;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.25s;
+}
+.save-btn:hover{
+    background: #000;
+    transform: translateY(-2px);
+}

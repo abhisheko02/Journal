@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood History - Journal</title>
+    <link rel="stylesheet" href="mood.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">journal.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="entries.html">Entries</a>
+            <a href="calendar.html">Calendar</a>
+            <a href="mood.html" class="active-link">Mood History</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+    <main class="mood-page">
+        <section class="mood-intro">
+            <p class="eyebrow">A LITTLE SELF-REFLECTION</p>
+            <h1>Your feelings,<br><em>over time.</em></h1>
+            <p>Notice your moods, one entry at a time.</p>
+        </section>
+        <section class="mood-summary">
+            <div class="summary-card">
+                <p>Total entries</p>
+                <h2 id="totalEntries">0</h2>
+            </div>
+            <div class="summary-card">
+                <p>Most common mood</p>
+                <h2 id="commonMood">—</h2>
+            </div>
+            <div class="summary-card">
+                <p>Moods recorded</p>
+                <h2 id="moodCount">0</h2>
+            </div>
+        </section>
+        <section class="mood-chart-section">
+            <h2>Your mood distribution</h2>
+            <p class="section-description">
+                A look at the moods you've recorded in your journal.
+            </p>
+            <div id="moodChart" class="mood-chart"></div>
+        </section>
+        <section class="mood-history-section">
+            <h2>Recent mood history</h2>
+            <p class="section-description">
+                Your latest journal entries and their recorded moods.
+            </p>
+            <div id="moodHistory"></div>
+        </section>
+    </main>
+    <footer>
+        <p>Every feeling deserves a little space.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

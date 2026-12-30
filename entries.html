@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Entries-Journal</title>
+        <link rel="stylesheet" href="entries.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="logo">journal.</a>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="entries.html" class="active-link">Entries</a>
+                <a href="calendar.html">Calendar</a>
+                <a href="mood.html">Mood History</a>
+                <a href="index.html#about">About</a>
+            </nav>
+        </header>
+        <main class="archive-page">
+            <div class="archive-header">
+                <p class="archive-label">
+                    YOUR JOURNAL
+                </p>
+                <h1>All entries.</h1>
+                <p class="archive-description">
+                    Everything you have written, in one place.
+                </p>
+            </div>
+            <div class="search-box">
+                <input type="text"
+                        id="searchInput"
+                        placeholder="Search your entries...">
+            </div>
+            <div class="archive-tools">
+                <button class="filter-btn active-filter"
+                        data-filter="all">
+                    All
+                </button>
+                <button class="filter-btn"
+                        data-filter="happy">
+                    :) Happy
+                </button>
+                <button class="filter-btn"
+                        data-filter="calm">
+                    >_< Calm
+                </button>
+                <button class="filter-btn"
+                        data-filter="sad">
+                    :( Sad
+                </button>
+                <button class="filter-btn"
+                        data-filter="angry">
+                    :/ Angry
+                </button>
+                <button class="filter-btn"
+                        data-filter="excited">
+                    :D Excited
+                </button>
+            </div>
+            <div id="archiveList" class="archive-list"></div>
+            <div id="archiveEmpty"
+                 class="archive-empty"
+                 style="display: none;">
+                <h2>Nothing found!</h2>
+                <p>Try a different search or filter</p>
+            </div>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

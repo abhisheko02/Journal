@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calendar - Journal</title>
+    <link rel="stylesheet" href="calendar.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">journal.</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="entries.html">Entries</a>
+            <a href="calendar.html" class="active-link">Calendar</a>
+            <a href="mood.html">Mood History</a>
+            <a href="index.html#about">About</a>
+        </nav>
+    </header>
+    <main class="calendar-page">
+        <section class="calendar-header">
+            <p class="calendar-label">YOUR JOURNAL</p>
+            <h1>Your memories,<br><em>day by day.</em></h1>
+            <p class="calendar-description">
+                Every date holds a story. Find yours.
+            </p>
+        </section>
+        <section class="calendar-section">
+            <div class="calendar-navigation">
+                <button id="prevMonth" aria-label="Previous month">
+                    &larr;
+                </button>
+                <h2 id="monthYear">October 2026</h2>
+                <button id="nextMonth" aria-label="Next month">
+                    &rarr;
+                </button>
+            </div>
+            <div class="calendar-grid" id="calendarGrid">
+            </div>
+            <p class="calendar-hint">
+                Dates with a dot contain journal entries.
+            </p>
+        </section>
+        <section class="day-entries">
+            <h2 id="selectedDateTitle">Select a date</h2>
+            <div id="dayEntries">
+                <p class="empty-day">
+                    Choose a date on the calendar to explore your memories.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Made for thoughts that deserve to be remembered.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

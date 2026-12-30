@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: #f4f0e8;
+    color: #222;
+    font-family: "DM Mono", monospace;
+    line-height: 1.6;
+}
+.navbar{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    border-bottom: 1px solid #d6d0c4;
+}
+.logo{
+    font-family: "Libre Baskerville", serif;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #222;
+}
+nav{
+    display: flex;
+    gap: 30px;
+}
+nav a{
+    color: #555;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.2s;
+}
+nav a:hover{
+    color: #000;
+}
+.active-link{
+    color: #222;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+.archive-page{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 24px;
+}
+.archive-header{
+    margin-bottom: 50px;
+}
+.archive-label{
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    opacity: 0.6;
+}
+.archive-header h1{
+    font-family: "Libre Baskerville", serif;
+    font-size: 52px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.archive-description{
+    font-size: 17px;
+    opacity: 0.65;
+}
+.search-box{
+    margin-bottom: 25px;
+}
+.search-box input{
+    width: 100%;
+    padding: 16px 18px;
+    border: 1px solid #d8d2c7;
+    border-radius: 6px;
+    background: transparent;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+.search-box input:focus{
+    border-color: #222;
+}
+.archive-tools{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+.filter-btn{
+    border: 1px solid #d8d2c7;
+    background: transparent;
+    padding: 9px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+.filter-btn:hover{
+    background: #e8e2d7;
+}
+.active-filter{
+    background: #222;
+    color: #f4f0e8;
+    border-color: #222;
+}
+.archive-list{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.archive-card{
+    display: block;
+    padding: 28px;
+    border: 1px solid #ddd6ca;
+    background: rgba(255, 255, 255, 0.25);
+    text-decoration: none;
+    color: inherit;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+.archive-card:hover{
+    transform: translateY(-2px);
+    border-color: #aaa;
+    background: rgba(255, 255, 255, 0.45);
+}
+.archive-card-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+.archive-date{
+    font-size: 11px;
+    opacity: 0.55;
+}
+.archive-mood{
+    font-size: 13px;
+}
+.archive-title{
+    font-family: "Libre Baskerville", serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.archive-preview{
+    font-size: 14px;
+    line-height: 1.7;
+    opacity: 0.65;
+}
+.archive-empty{
+    text-align: center;
+    padding: 80px 20px;
+}
+.archive-empty h2{
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.archive-empty p{
+    opacity: 0.6;
+}

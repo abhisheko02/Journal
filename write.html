@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Write-Journal</title>
+        <link rel="stylesheet" href="write.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="index.html" class="logo">journal.</a>
+            <a href="index.html" class="back-link">Back</a>
+        </header>
+        <main class="write-page">
+            <p class="date" id="entryDate"></p>
+            <input type="text"
+                id="entryTitle"
+                class="title-input"
+                placeholder="Give this day a name..."
+                autocomplete="off">
+            <div class="mood-section">
+                <p class="label">How are you feeling?</p>
+                <div class="moods">
+                    <button class="mood" data-mood="happy">:)</button>
+                    <button class="mood" data-mood="calm">>_<</button>
+                    <button class="mood" data-mood="sad">:(</button>
+                    <button class="mood" data-mood="angry">:/</button>
+                    <button class="mood" data-mood="excited">:D</button>
+                </div>
+            </div>
+            <textarea id="entryContent"
+                        class="writing-area"
+                        placeholder="Start writing...
+                                    What happened today?
+                                    What are you thinking about?
+                                    What do you wish you could say?"
+            ></textarea>
+            <div class="writing-footer">
+                <span id="wordCount">
+                    0 words
+                </span>
+                <button id="saveBtn" class="save-btn">
+                    Save entry
+                </button>
+            </div>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
